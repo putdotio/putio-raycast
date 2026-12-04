@@ -3,16 +3,11 @@
 Raycast extension for put.io files, transfers, and history, installed from the
 [Raycast Store](https://www.raycast.com/putio/putio). Commands, preferences,
 and scripts live in the [extension manifest](./package.json); source lives in
-`src/`. Contributor setup is in [CONTRIBUTING.md](./CONTRIBUTING.md).
-
-## Rules
-
-- Keep `README.md` consumer-facing and contributor workflow in `CONTRIBUTING.md`.
-- Keep `pnpm run build` in `scripts.verify` so Raycast compiles the commands.
+`src/`. Contributor setup and validation live in
+[CONTRIBUTING.md](./CONTRIBUTING.md).
 
 ## Verification
 
-- `pnpm run verify` is the gate.
 - When behavior changes, smoke test the affected command with `pnpm run dev`.
   It uses the app-specific password from your local Raycast preferences, so
   Delete, Rename, and Add Transfers act on that real put.io account.

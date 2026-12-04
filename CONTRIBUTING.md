@@ -2,8 +2,10 @@
 
 ## Setup
 
+Node (`.node-version`) and pnpm (`packageManager` in `package.json`) are pinned.
+
 ```bash
-pnpm install
+pnpm install --frozen-lockfile
 pnpm run hooks:install
 ```
 
