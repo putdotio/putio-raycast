@@ -6,4 +6,4 @@ minimumReleaseAgeExclude:
   - "@putdotio/*"
 
 overrides:
-  axios: 1.21.1
+  axios: 1.22.0
