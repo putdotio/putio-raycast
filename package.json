@@ -122,8 +122,5 @@
     "test": "node --test tests/*.test.cjs"
   },
   "version": "1.0.0",
-  "engines": {
-    "node": ">=24.19.0"
-  },
   "packageManager": "pnpm@12.29.0"
 }
