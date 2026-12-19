@@ -43,7 +43,7 @@ jobs:
       - name: Verify extension
         run: pnpm run verify
 
-      - uses: putdotio/.github/.github/actions/links@9e12c2ffb4db6b2b8f6082d74d3c8a1d74c187a2 # v4.0.0
+      - uses: putdotio/.github/.github/actions/links@834df302498791152e36a6871a1bd439f85f7ffc # v4.4.0
 
       - if: ${{ !cancelled() }}
-        uses: putdotio/.github/.github/actions/scan@9e12c2ffb4db6b2b8f6082d74d3c8a1d74c187a2 # v4.0.0
+        uses: putdotio/.github/.github/actions/scan@834df302498791152e36a6871a1bd439f85f7ffc # v4.4.0
