@@ -196,10 +196,10 @@ importers:
         version: 1.17.0(@putdotio/api-client@8.49.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1))
       '@raycast/api':
         specifier: ^2.0.0
-        version: 2.18.0(@types/node@26.6.5)(@types/react@19.3.0)(supports-color@8.1.1)
+        version: 2.18.1(@types/node@26.6.5)(@types/react@19.3.0)(supports-color@8.1.1)
       '@raycast/utils':
         specifier: ^2.2.7
-        version: 2.3.3(@raycast/api@2.18.0(@types/node@26.6.5)(@types/react@19.3.0)(supports-color@8.1.1))(react@19.3.1)
+        version: 2.3.3(@raycast/api@2.18.1(@types/node@26.6.5)(@types/react@19.3.0)(supports-color@8.1.1))(react@19.3.1)
     devDependencies:
       '@raycast/eslint-config':
         specifier: ^2.2.0
@@ -741,8 +741,8 @@ packages:
     peerDependencies:
       '@putdotio/api-client': '>=8.46.0'
 
-  '@raycast/api@2.18.0':
-    resolution: {integrity: sha512-WxA8VYRp3EyvoCD1HzqbuQbdTGvsB1f9TOn51IIGHR1umFx7Qw/dEWYeBgn6amc7MxLzTB+d8PgXt+XnatBRtw==}
+  '@raycast/api@2.18.1':
+    resolution: {integrity: sha512-Fe8rnqIpf9jZAddoEPT5a7Lf9MPhxiD+Nt47/3eNvD1g+6iAZOSW5wVzQUlXntrD0xk7aKnn2/5zXeopej1KVA==}
     engines: {node: '>=22.22.2'}
     hasBin: true
     peerDependencies:
@@ -2121,7 +2121,7 @@ snapshots:
       es6-error: 4.1.1
       truncate-middle: 1.0.6
 
-  '@raycast/api@2.18.0(@types/node@26.6.5)(@types/react@19.3.0)(supports-color@8.1.1)':
+  '@raycast/api@2.18.1(@types/node@26.6.5)(@types/react@19.3.0)(supports-color@8.1.1)':
     dependencies:
       '@oclif/core': 5.1.17
       '@oclif/plugin-autocomplete': 4.0.6(supports-color@8.1.1)
@@ -2160,9 +2160,9 @@ snapshots:
       - supports-color
       - typescript
 
-  '@raycast/utils@2.3.3(@raycast/api@2.18.0(@types/node@26.6.5)(@types/react@19.3.0)(supports-color@8.1.1))(react@19.3.1)':
+  '@raycast/utils@2.3.3(@raycast/api@2.18.1(@types/node@26.6.5)(@types/react@19.3.0)(supports-color@8.1.1))(react@19.3.1)':
     dependencies:
-      '@raycast/api': 2.18.0(@types/node@26.6.5)(@types/react@19.3.0)(supports-color@8.1.1)
+      '@raycast/api': 2.18.1(@types/node@26.6.5)(@types/react@19.3.0)(supports-color@8.1.1)
       dequal: 2.0.3
     optionalDependencies:
       react: 19.3.1
