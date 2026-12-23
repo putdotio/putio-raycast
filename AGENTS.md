@@ -13,9 +13,3 @@ and scripts live in the [extension manifest](./package.json); source lives in
   Delete, Rename, and Add Transfers act on that real put.io account.
 - Docs-only changes need no runtime proof. `pnpm run markdown:check` checks
   formatting. Confirm external links and commands yourself.
-
-## Delivery
-
-A merge to `main` runs CI only. Store submission is a manual
-`pnpm run publish`: it opens a pull request in Raycast's extensions repository,
-and users get the change only after Raycast merges it.
