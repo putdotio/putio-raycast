@@ -6,10 +6,7 @@ Node (`.node-version`) and pnpm (`packageManager` in `package.json`) are pinned.
 
 ```bash
 pnpm install --frozen-lockfile
-pnpm run hooks:install
 ```
-
-`hooks:install` adds a pre-push hook that runs `pnpm run verify`.
 
 ## Validation
 
