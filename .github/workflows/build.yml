@@ -16,7 +16,7 @@ concurrency:
 permissions: {}
 
 jobs:
-  build:
+  verify:
     runs-on: ${{ vars.CI_RUNNER_MACOS || 'zci-macos' }}
     timeout-minutes: 10
     permissions:
