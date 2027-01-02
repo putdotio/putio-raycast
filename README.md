@@ -1,5 +1,5 @@
 <div align="center">
-  <p><img src="https://static.put.io/images/putio-boncuk.png" width="72" alt=""></p>
+  <p><img src="assets/putio.png" width="72" alt="put.io boncuk"></p>
 
   <h1>put.io Raycast extension</h1>
 
